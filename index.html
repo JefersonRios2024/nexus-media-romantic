@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nexus Media | Regalos para Parejas</title>
+  <meta name="description" content="Nexus Media - Regalos románticos y personalizados para parejas. Sorprende a esa persona especial con detalles únicos y llenos de amor.">
+  <link rel="icon" href="JPG 3.0/love-romantic.jpg" type="image/jpg" />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+
+  <header class="navbar">
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#quienes-somos">Quiénes Somos</a></li>
+        <li><a href="#productos">Regalos</a></li>
+        <li><a href="#testimonios">Testimonios</a></li>
+        <li><a href="#contacto">Contáctanos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+
+    <section id="inicio" class="fade-in">
+      <div class="contenido">
+        <h1 class="titulo-romantico">Bienvenidos a Nexus Media 💖</h1>
+        <p>Somos una empresa dedicada a crear experiencias inolvidables con regalos personalizados para parejas. Porque el amor merece celebrarse cada día. 🎁❤️</p>
+        <p>Creemos que cada detalle cuenta cuando se trata de amor. En Nexus Media te ayudamos a sorprender a esa persona especial con obsequios únicos que transmiten cariño, compromiso y creatividad. Nuestro objetivo es que cada regalo cuente una historia y deje una huella en el corazón.</p>
+        <p>Desde relaciones a distancia hasta celebraciones inesperadas, somos expertos en transformar sentimientos en detalles físicos que tocan el alma. Cada pedido es tratado como único, porque cada historia de amor es irrepetible. ✨</p>
+        <p>Nuestra visión es convertirnos en la empresa número uno en Latinoamérica dedicada exclusivamente a conectar corazones con detalles sinceros, amorosos y memorables. 💌</p>
+        <div class="galeria">
+          <img src="JPG 3.0/obsequi 2.jpg" alt="Regalo para parejas" title="Nexus Media">
+          <img src="JPG 3.0/los obsequios mas bellos_files/regalo para tu mujer.jpg" alt="Regalo para parejas" title="Nexus Media">
+        </div>
+      </div>
+    </section>
+
+
+    <section id="reservas-menu" class="fade-in">
+      <div class="contenido">
+        <h2>🍷 Reserva tu experiencia romántica</h2>
+        <form id="form-reserva" action="https://formspree.io/f/mdkdozgj" method="POST">
+          <input type="text" name="nombre" placeholder="Nombre completo" required>
+          <input type="tel" name="telefono" placeholder="Teléfono" required>
+          <input type="date" name="fecha" required>
+          <input type="time" name="hora" required>
+          <input type="number" name="personas" placeholder="Nº de personas" min="1" required>
+          <textarea name="mensaje" placeholder="Notas adicionales"></textarea>
+          <button type="submit" class="boton-amor">Reservar 💌</button>
+        </form>
+
+        <div class="menu-container">
+          <h3>🥂 Menú para sorprender</h3>
+          <div class="menu-item">
+            <span>Desayuno romántico</span>
+            <span>$50.000</span>
+            <button type="button" onclick="agregarAlCarrito('Desayuno romántico', 50000)">Añadir</button>
+          </div>
+          <div class="menu-item">
+            <span>Cena a la luz de las velas</span>
+            <span>$120.000</span>
+            <button type="button" onclick="agregarAlCarrito('Cena romántica', 120000)">Añadir</button>
+          </div>
+          <div class="menu-item">
+            <span>Picnic en pareja</span>
+            <span>$80.000</span>
+            <button type="button" onclick="agregarAlCarrito('Picnic en pareja', 80000)">Añadir</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <div id="carrito-flotante">
+      🛒 <span id="contador-carrito">0</span> | Total: $<span id="total-carrito">0</span>
+    </div>
+
+<div class="pago-container" style="display:none; margin:20px;">
+    <h2>Elige tu método de pago</h2>
+    <a href="#" class="btn-pago nequi">💜 Pagar con Nequi</a>
+    <a href="#" class="btn-pago daviplata">❤️ Pagar con Daviplata</a>
+    <a href="#" class="btn-pago whatsapp">💬 Enviar comprobante por WhatsApp</a>
+</div>
+
+<section id="quienes-somos" class="fade-in">
+      <div class="contenido">
+        <h2>¿Quiénes somos?</h2>
+        <p>Nexus Media nació del deseo de mantener viva la chispa del amor, incluso a la distancia. Creamos regalos que enamoran, emocionan y conectan corazones. 💘</p>
+        <p>Somos un equipo apasionado por el romanticismo, el diseño y los pequeños detalles. Nos inspiramos en las historias reales de amor y buscamos representar esos sentimientos en productos que se entregan con el alma. No solo vendemos regalos: creamos recuerdos inolvidables. 💕</p>
+        <p>Nuestra misión es hacer que cada pareja, sin importar la distancia o el tiempo, sienta que el amor se puede tocar, oler, leer... y vivir. Porque cada historia es única, nuestros productos también lo son. ✨</p>
+        <p>Nos mueve el amor verdadero, el esfuerzo de quienes luchan por mantener encendida la llama, los aniversarios que parecen cuentos, los “te extraño” que se convierten en poemas. Somos mucho más que una empresa: somos parte de tu historia. 💫</p>
+      </div>
+    </section>
+
+
+    <section id="productos" class="fade-in">
+      <div class="contenido">
+        <h2>🎁 Nuestros Regalos Más Populares</h2>
+        <ul style="text-align: left; padding: 0 60px;">
+          <li><strong>Cartas personalizadas:</strong> Hechas con palabras del corazón, perfectas para expresar todo lo que sientes cuando las palabras no alcanzan.</li>
+          <li><strong>Cajas sorpresa románticas:</strong> Dulces, mensajes, pequeños recuerdos, luces, aromas... todo en una presentación mágica.</li>
+          <li><strong>Experiencias virtuales:</strong> Cena a distancia, juegos románticos, retos para parejas y conexiones profundas desde cualquier parte del mundo.</li>
+        </ul>
+        <p>Cada regalo es diseñado con amor, cuidando cada detalle, desde la presentación hasta la emoción que genera al abrirlo. Queremos que vivas momentos memorables con tu persona favorita.</p>
+        <p>Además, contamos con opciones temáticas según la ocasión: aniversarios, reconciliaciones, cumpleaños, propuestas románticas, fechas especiales como San Valentín o simplemente... “porque sí”. Regalar amor no necesita una excusa. 💝</p>
+        <p>También personalizamos tus ideas. ¿Tienes algo en mente? ¡Nosotros lo hacemos realidad! Nos encanta crear junto a ti.</p>
+        <div class="galeria">
+          <img src="JPG 3.0/obsequio 1.jpg" alt="Caja romántica" title="Caja de amor">
+          <img src="JPG 3.0/los obsequios mas bellos_files/san valentin.jpg" alt="Caja romántica" title="Caja de amor">
+        </div>
+      </div>
+    </section>
+
+
+    <section id="testimonios" class="fade-in">
+      <div class="contenido">
+        <h2>💌 Lo que dicen nuestras parejas</h2>
+
+        <div class="burbuja-testimonio">"Gracias a Nexus Media, la distancia entre mi novia y yo se sintió más corta. ¡Ella lloró de emoción al recibir el regalo!"</div>
+        <div class="burbuja-testimonio">"Cada detalle fue perfecto, se nota que hacen las cosas con el corazón. ¡Repetiré sin dudar!" 💑</div>
+        <div class="burbuja-testimonio">"Recomiendo Nexus Media al 100%. El amor no tiene fecha, y ellos lo saben reflejar en cada producto."</div>
+        <div class="burbuja-testimonio">"El trato fue cálido, la presentación hermosa. Mi novio guardó el regalo tal cual. Gracias por tanto amor." 💗</div>
+
+        <h3 class="opina-titulo">💭 ¿Qué opinas tú?</h3>
+        <form class="formulario-opinion" onsubmit="enviarOpinion(event)">
+          <textarea id="opinion" placeholder="Escribe tu opinión aquí..." required></textarea>
+          <button type="submit" class="boton-amor">Enviar a WhatsApp 💌</button>
+        </form>
+      </div>
+    </section>
+
+
+    <section id="contacto" class="fade-in">
+      <div class="contenido">
+        <h2>📞 Contáctanos</h2>
+        <p>¿Tienes preguntas o quieres hacer un pedido especial? ¡Escríbenos! Estamos listos para ayudarte a hacer realidad ese regalo soñado para tu pareja. 💌</p>
+        <p><strong>Email:</strong> nexusmedia204@gmail.com</p>
+        <p><strong>WhatsApp:</strong> +57 320 844 8159</p>
+        <p>También puedes seguirnos en nuestras redes sociales para ver nuestras creaciones, ideas románticas y mensajes llenos de amor. ¡Cada semana compartimos historias reales de nuestros clientes! ❤️</p>
+        <p>Estás a un mensaje de sorprender a quien amas. No dejes pasar la oportunidad de hacerle sentir cuánto te importa. En Nexus Media estamos para ayudarte a hacer magia con tus sentimientos. ✨</p>
+        <div class="alinear">
+          <a href="https://wa.me/573208448159?text=Hola%20quiero%20hacer%20un%20pedido%20romántico%20en%20Nexus%20Media%20💕" target="_blank">
+            <button class="boton-amor">Haz tu pedido ahora 💝</button>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <script>
+    function enviarOpinion(e) {
+      e.preventDefault();
+      const opinion = document.getElementById('opinion').value.trim();
+      if(opinion) {
+        const mensaje = encodeURIComponent("Hola, quiero dejar una opinión sobre la página: " + opinion);
+        window.open("https://wa.me/573208448159?text=" + mensaje, "_blank");
+      }
+    }
+  </script>
+
+
+  <a href="https://wa.me/573208448159?text=Hola%20quiero%20hacer%20un%20pedido%20romántico%20en%20Nexus%20Media%20💕" target="_blank" class="whatsapp-float" aria-label="Enviar WhatsApp">
+    <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp">
+  </a>
+
+
+  <section class="contenido">
+    <div class="alinear" style="gap: 30px; margin-top: 15px;">
+      <a href="https://www.facebook.com/Jeferson%20Hernandez" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook" width="40">
+      </a>
+      <a href="https://www.instagram.com/jeferson_moreno024" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" width="40">
+      </a>
+      <section class="redes-sociales">
+        <a href="https://www.tiktok.com/@jeferson_10236" target="_blank" title="Sígueme en TikTok">
+          <img src="https://cdn-icons-png.flaticon.com/512/3046/3046120.png" alt="TikTok" width="40">
+        </a>
+        <a href="https://t.me/+573332300161" target="_blank" title="Escríbeme en Telegram">
+          <img src="https://cdn-icons-png.flaticon.com/512/2111/2111646.png" alt="Telegram" width="40">
+        </a>
+      </section>
+    </div>
+
+    <div class="alinear" style="margin-top: 25px;">
+      <a href="https://wa.me/573208448159?text=Hola%20quiero%20hacer%20un%20pedido%20romántico%20en%20Nexus%20Media%20💕" target="_blank">
+        <button class="boton-amor">Haz tu pedido ahora 💝</button>
+      </a>
+    </div>
+  </section>
+
+  <div class="contenido">
+    <div class="formulario-opinion textarea">
+      <form action="https://formspree.io/f/mdkdozgj" method="POST">
+        <h2 class="titulo1">NOMBRE Y APELLIDO</h2><br>
+        <input type="text" name="NOMBRE" placeholder="NOMBRE Y APELLIDO" required><br><br>
+
+        <h2 class="titulo2">Correo Electrónico</h2><br>
+        <input type="email" name="Correo" placeholder="Correo Electrónico" required><br><br>
+
+        <h2 class="titulo3">número telefónico</h2><br>
+        <input type="text" name="teléfono" placeholder="número telefónico" required><br><br>
+
+        <h2 class="titulo4">Caja de sugerencias</h2><br>
+        <textarea id="sugerencia" name="mensaje" placeholder="Déjanos tu comentario" required></textarea><br><br><br>
+
+        <input type="submit" value="enviar" class="boton-amor"><br><br>
+      </form>
+    </div>
+  </div>
+
+  
+  <script>
+    
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', function(e){
+        const href = this.getAttribute('href');
+        if(href.startsWith('#') && href.length > 1){
+          e.preventDefault();
+          const target = document.querySelector(href);
+          if(target){
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            
+            document.querySelectorAll('.navbar a').forEach(x => x.classList.remove('active'));
+            this.classList.add('active');
+          }
+        }
+      });
+    });
+
+    
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('visible');
+          
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.fade-in').forEach(el => io.observe(el));
+
+    
+    const sections = document.querySelectorAll('main section[id]');
+    const navLinks = document.querySelectorAll('.navbar nav ul li a');
+    window.addEventListener('scroll', () => {
+      let fromTop = window.scrollY + 90;
+      sections.forEach(section => {
+        if(section.offsetTop <= fromTop && (section.offsetTop + section.offsetHeight) > fromTop){
+          navLinks.forEach(link => {
+            link.classList.remove('active');
+            if(link.getAttribute('href') === '#' + section.id){
+              link.classList.add('active');
+            }
+          });
+        }
+      });
+    });
+  </script>
+
+  
+  
+
+
+<script>
+let totalCarrito = 0;
+let cantidadCarrito = 0;
+
+function agregarAlCarrito(nombre, precio) {
+  cantidadCarrito++;
+  totalCarrito += precio;
+
+  document.getElementById('contador-carrito').innerText = cantidadCarrito;
+  document.getElementById('total-carrito').innerText = totalCarrito.toLocaleString();
+
+  document.querySelector('.pago-container').style.display = 'block';
+  actualizarBotonesPago();
+}
+
+function actualizarBotonesPago() {
+  document.querySelector('.btn-pago.nequi').href = 
+    `nequi://send?phone=3208448159&amount=${totalCarrito}&message=Pago%20Tienda`;
+  document.querySelector('.btn-pago.daviplata').href = 
+    `daviplata://send?phone=3208448159&amount=${totalCarrito}&message=Pago%20Tienda`;
+  document.querySelector('.btn-pago.whatsapp').href = 
+    `https://wa.me/573208448159?text=Hola%2C%20te%20env%C3%ADo%20el%20comprobante%20de%20mi%20pago%20por%20${totalCarrito}`;
+}
+</script>
+
+<script>
+// Carrito y botones de pago centralizados (versión única y limpia)
+let totalCarrito = 0;
+let cantidadCarrito = 0;
+
+function agregarAlCarrito(nombre, precio) {
+  cantidadCarrito++;
+  totalCarrito += precio;
+
+  const contadorEl = document.getElementById('contador-carrito');
+  const totalEl = document.getElementById('total-carrito');
+  if (contadorEl) contadorEl.innerText = cantidadCarrito;
+  if (totalEl) totalEl.innerText = totalCarrito.toLocaleString();
+
+  const pagoCont = document.querySelector('.pago-container');
+  if (pagoCont) pagoCont.style.display = 'block';
+
+  actualizarBotonesPago();
+}
+
+function actualizarBotonesPago() {
+  const monto = totalCarrito || 0;
+  const nequi = document.querySelector('.btn-pago.nequi');
+  const davi = document.querySelector('.btn-pago.daviplata');
+  const wa = document.querySelector('.btn-pago.whatsapp');
+
+  if (nequi) nequi.href = `nequi://send?phone=3208448159&amount=${monto}&message=Pago%20Nexus%20Media`;
+  if (davi) davi.href = `daviplata://send?phone=3208448159&amount=${monto}&message=Pago%20Nexus%20Media`;
+  if (wa) wa.href = `https://wa.me/573208448159?text=${encodeURIComponent('Hola, te envío el comprobante de pago por $' + monto)}`;
+}
+
+// Al cargar la página, si el carrito tiene monto (ej. desde sesión) mostrar botones (opcional)
+document.addEventListener('DOMContentLoaded', function(){
+  if (totalCarrito > 0) {
+    const pagoCont = document.querySelector('.pago-container');
+    if (pagoCont) pagoCont.style.display = 'block';
+    actualizarBotonesPago();
+  }
+});
+</script>
+</body>
+
+
+</html>
